@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ad-astra": {
+      "type": "http",
+      "url": "https://mcp.adastracomputing.com"
+    }
+  }
+}

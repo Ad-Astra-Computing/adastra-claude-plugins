@@ -1,0 +1,14 @@
+{
+  "name": "adastra",
+  "description": "Slash commands for the Ad Astra Computing MCP server at mcp.adastracomputing.com.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Ad Astra Computing, Inc.",
+    "email": "hello@adastracomputing.com",
+    "url": "https://adastracomputing.com"
+  },
+  "homepage": "https://adastracomputing.com/mcp",
+  "repository": "https://github.com/Ad-Astra-Computing/adastra-claude-plugins",
+  "license": "Apache-2.0",
+  "keywords": ["ad-astra", "mcp", "research", "consulting"]
+}

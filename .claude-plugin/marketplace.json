@@ -1,0 +1,23 @@
+{
+  "name": "adastra-claude-plugins",
+  "owner": {
+    "name": "Ad Astra Computing, Inc.",
+    "email": "hello@adastracomputing.com",
+    "url": "https://adastracomputing.com"
+  },
+  "metadata": {
+    "description": "Claude Code plugins published by Ad Astra Computing.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "adastra",
+      "source": "./plugins/adastra",
+      "description": "Wraps the Ad Astra MCP server with namespaced slash commands for products, the organization profile, contact channels, and contact-intent submission.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "homepage": "https://adastracomputing.com/mcp",
+      "license": "Apache-2.0"
+    }
+  ]
+}
