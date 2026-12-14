@@ -1,4 +1,5 @@
 ---
+name: contact
 description: Show the available contact channels for Ad Astra Computing. Use when the user asks how to reach Ad Astra, what email addresses to use, or which channel fits a given intent.
 ---
 

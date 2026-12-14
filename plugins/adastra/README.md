@@ -6,7 +6,7 @@ Slash commands for the Ad Astra Computing MCP server at `mcp.adastracomputing.co
 
 | Command | What it does |
 | --- | --- |
-| `/adastra:products` | Lists Ad Astra products. Optional argument filters by status (`active`, `research`, `future`). |
+| `/adastra:products` | Lists Ad Astra products. Optional argument filters by status (`active` or `future`). |
 | `/adastra:org` | Shows the organization profile and the three lab principles. |
 | `/adastra:contact` | Lists the available contact channels (mailto addresses). |
 | `/adastra:submit-intent` | Walks you through a contact intent (type, name, email, message, consent) and submits it to the MCP server. Returns a verifiable signed receipt. |

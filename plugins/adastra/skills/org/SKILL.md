@@ -1,4 +1,5 @@
 ---
+name: org
 description: Show the Ad Astra Computing organization profile and lab principles. Use when the user asks about Ad Astra, who they are, what they do, their values, or their focus areas.
 ---
 

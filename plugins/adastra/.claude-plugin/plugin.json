@@ -1,7 +1,7 @@
 {
   "name": "adastra",
   "description": "Slash commands for the Ad Astra Computing MCP server at mcp.adastracomputing.com.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": {
     "name": "Ad Astra Computing, Inc.",
     "email": "hello@adastracomputing.com",
