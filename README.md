@@ -28,7 +28,7 @@ Reload plugins or restart the session, and the new slash commands appear under t
 
 After installing the `adastra` plugin, the following slash commands are available:
 
-- `/adastra:products` — list Ad Astra products (active, research, future)
+- `/adastra:products`: list Ad Astra products (active or future)
 - `/adastra:org` — show the organization profile and lab principles
 - `/adastra:contact` — show contact channels
 - `/adastra:submit-intent` — submit a signed contact intent through the MCP server
